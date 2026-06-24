@@ -9,6 +9,11 @@ test('login test', async () => {
     await page.locator('.fa.fa-search').click();
     const pageTitle = await page.title();
     console.log(pageTitle);
+
+    await page.getByRole('textbox', { name: 'Search' }).fill('mobile');
+    await page.locator('.fa.fa-search').click();
+    const pageTitle1 = await page.title();
+    console.log(pageTitle1);
     
     
 })
